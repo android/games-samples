@@ -27,6 +27,7 @@ then build and run the samples from Android Studio.
 
 ## Version history
 
+1.1.5 - Updated to current AGDK versions
 1.1.4 - Updated to current AGDK/NDK/AGP versions, 16KB page compatible fix
 
 ## License

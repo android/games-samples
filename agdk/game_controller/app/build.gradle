@@ -24,8 +24,8 @@ android {
         applicationId 'com.google.android.games.paddleboat.gamecontrollersample'
         minSdkVersion 24
         targetSdkVersion 37
-        versionCode     6
-        versionName    '1.1.4'
+        versionCode     7
+        versionName    '1.1.5'
         externalNativeBuild {
             cmake {
                 arguments '-DANDROID_STL=c++_shared',
@@ -36,8 +36,7 @@ android {
     buildTypes {
         release {
             minifyEnabled = false
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
-                          'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
         }
     }
     externalNativeBuild {
@@ -63,7 +62,7 @@ dependencies {
     implementation "androidx.constraintlayout:constraintlayout:2.2.1"
     implementation 'androidx.fragment:fragment:1.8.9'
     implementation "androidx.games:games-activity:4.4.2"
-    implementation "androidx.games:games-controller:2.0.2"
+    implementation "androidx.games:games-controller:2.3.0-alpha01"
     implementation "com.android.ndk.thirdparty:libpng:1.6.37-alpha-1"
 
     // Example of using local .aar files in libs/ directory.

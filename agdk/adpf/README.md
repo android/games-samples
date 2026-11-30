@@ -59,6 +59,7 @@ https://developer.android.com/ndk/reference/group/thermal
 
 ## Version history
 
+1.2.4 - Updated to current AGDK versions
 1.2.3 - Updated to current AGDK/NDK/AGP versions, 16KB page compatible fix
 
 ## License
